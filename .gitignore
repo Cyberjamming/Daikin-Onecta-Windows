@@ -1,0 +1,9 @@
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+# Never commit your settings / Daikin token
+config.json
+domoticz_state.json
